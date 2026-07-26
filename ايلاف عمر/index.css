@@ -1,0 +1,100 @@
+:root {
+--main: #b539b5;
+--light-blue:#298bb9;
+--gold: #f1c40f;
+--bg-page: #f8fbff;
+--text-dark:#2c3e50;
+--white: #ffffff;
+--border-color: #d0e3f7;
+--shadow: 0 4px  12px rgba(11, 83 ,148, 0.1);
+--success: #27ae60;
+--danger: #e74c3c;
+--bg-page:#f8fbff;
+}
+{
+    margin: 0;
+   padding: 0;
+    box-sizing: "Segoe UI",Tahoma, Arial,
+    
+}
+body {
+    background-color: var(--bg);
+    min-height: 100vh;
+    padding: 20px;
+}
+cotainer {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+card {
+    background: var(--white) ;
+    padding:  25PX;
+    box-shadow: var(--shadow);
+    margin-bottom: 15PX;
+}
+h1,h2,h3 {
+    color: var(--main);
+    margin-bottom: 15px ;
+    }
+    btn {
+        padding: 10px 20px;
+        border:none;
+        border-radius: 8px ;
+        cursor:pointer;
+        font-size: 0.3s;
+        margin: 5px;
+            }
+ btn-primary {
+ background: var(--main);
+ color:var(--white);
+           }
+  btn-primary {
+ background: var(--main);
+ color: var(--white); 
+           }
+ btn-primary:hover {
+ background: #9a2f9a;
+            }
+ btn-success {
+ background: var(--danger);
+color: var(--white);
+            }
+            input, select, table {
+           width: 100%;
+           padding: 10px;
+           margin: 8px 0;
+           border: 1px solid var(--border-color);
+           border-radius: 8px;
+           font-size: 15px;
+        }
+        table {
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        th, td {
+            padding: 12px;
+            text-align: center;
+            border-bottom: 1px solid var(--border-color);
+        }
+        th {
+            background: var(--light-blue);
+            color: var(--white);
+        }
+        login-box {
+            max-width: 450px;
+            margin: 100px auto;
+            text-align: conter;
+        }
+        role-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-top: 25px;
+        }
+        @media (max-width: 768px) {
+            table {display: block; 
+            overflow-x: auto;}
+            btn {width:100%;  margin:5px 0;}
+        }
+            
+        

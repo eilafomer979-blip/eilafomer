@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport"
+        content="width=device-width,initial-scale=1.0">
+        <title>شاشة مدير الطلاب</title>
+        <link rel="stylesheet"
+        href="style.css">
+    </head>
+    <body>
+        <div class="container">
+            <div class="card">
+                <h1>لوحة تحكم مدير الطلاب</h1>
+                <button class="btn-danger "
+                onclick="window .location.href=index.html">تسجيل الخروج</button>
+                </div>
+                <--نموذج تسجيل الحضور--!>
+                <div class="card">
+                    <h3>تسجيل حضور جديد</h3>
+                    <label>اسم الطالب</label>
+                   <input type="text" placeholder="ادخل اسم الطالب">
+                   <label>الرقم الجامعي</label>
+                   <input type="text" placeholder="ادخل الرقم الجامعي">
+                   <label>الدفعة</label>
+                   <select>
+                    <option>2024دفعة</option>
+                    <caption>2025دفعة</caption>
+                    <option>2026دفعة</option>
+                  </select>
+                  <label>الحالة</label>
+                  <select>
+                    <option value="حاضر">حاضر</option>
+                   <option value="غائب">غائب</option>
+                  <option value="معتذر">معتذر</option>
+                  </select>
+                  <button class="btn-success"
+                  style="margin-top:15px;">حفظ الحضور</button>
+                  </div>
+                  <---جدول سجلات الحضور--!>
+                  <div class="card">
+                    <h3>جميع سجلات الحضور</h3>
+                    <table>
+                        <tr>
+                            <th>الرقم الجامعي</th>
+                            <th>اسم الطالب</th>
+                            <th>الدفعة</th>
+                            <th>التاريخ</th>
+                            <th>الحالة</th>
+                            <th>الاجراءات</th>
+                            </tr>
+                            <tr>
+                                <td>2026002</td>
+                                <td>ايلاف عمر</td>
+                                <td>دفعة2026</td>
+                                <td>21/7/2026</td>
+                                <td> <span style="color: var(--success)">حاضرة</span></td>
+                                <td>
+                                    <button class="btn btn-primary"
+                                    style="padding:5px 10px;font-size:13px;">حذف</button>
+                                    </td>
+                                    </tr>
+                                    </table>
+                                    </div>
+        </div>
+        </body>
+        </html>
+        
+
+          
+
+    
+        
+        
